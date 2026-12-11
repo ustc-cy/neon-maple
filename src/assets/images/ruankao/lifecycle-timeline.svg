@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+  <defs>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.5" stop-color="#a855f7"/>
+      <stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="620" fill="#0b0f1a"/>
+
+  <!-- 标题 -->
+  <text x="600" y="55" font-family="sans-serif" font-size="34" font-weight="800" fill="url(#titleGrad)" text-anchor="middle">生命周期分工：广度贯通 vs 深度攻坚</text>
+  <text x="600" y="92" font-family="sans-serif" font-size="17" fill="#94a3b8" text-anchor="middle">软件生命周期是串联两科知识点的主线</text>
+
+  <!-- 阶段框：6 个，宽 180，间距 12，起始 x=30 -->
+  <g font-family="sans-serif" font-size="17" font-weight="600" text-anchor="middle">
+    <!-- 可行性研究 -->
+    <rect x="30" y="180" width="180" height="70" rx="10" fill="rgba(148,163,184,0.07)" stroke="#334155" stroke-width="1.5"/>
+    <text x="120" y="222" fill="#cbd5e1">可行性研究</text>
+
+    <!-- 需求分析 -->
+    <rect x="222" y="180" width="180" height="70" rx="10" fill="rgba(148,163,184,0.07)" stroke="#334155" stroke-width="1.5"/>
+    <text x="312" y="222" fill="#cbd5e1">需求分析</text>
+
+    <!-- 概要设计：架构高亮 -->
+    <rect x="414" y="180" width="180" height="70" rx="10" fill="rgba(168,85,247,0.18)" stroke="#a855f7" stroke-width="2.5"/>
+    <text x="504" y="222" fill="#e9d5ff">概要设计</text>
+
+    <!-- 详细设计/编码 -->
+    <rect x="606" y="180" width="180" height="70" rx="10" fill="rgba(148,163,184,0.07)" stroke="#334155" stroke-width="1.5"/>
+    <text x="696" y="222" fill="#cbd5e1">详细设计/编码</text>
+
+    <!-- 测试 -->
+    <rect x="798" y="180" width="180" height="70" rx="10" fill="rgba(148,163,184,0.07)" stroke="#334155" stroke-width="1.5"/>
+    <text x="888" y="222" fill="#cbd5e1">测试</text>
+
+    <!-- 运维/退役 -->
+    <rect x="990" y="180" width="180" height="70" rx="10" fill="rgba(148,163,184,0.07)" stroke="#334155" stroke-width="1.5"/>
+    <text x="1080" y="222" fill="#cbd5e1">运维/退役</text>
+  </g>
+
+  <!-- 阶段间箭头 -->
+  <g fill="#475569">
+    <path d="M212 215 l10 0 l-4 -5 l0 10 z" transform="translate(0 0)"/>
+    <path d="M212 215 l10 0 l-4 -5 l0 10 z" transform="translate(192 0)"/>
+    <path d="M212 215 l10 0 l-4 -5 l0 10 z" transform="translate(384 0)"/>
+    <path d="M212 215 l10 0 l-4 -5 l0 10 z" transform="translate(576 0)"/>
+    <path d="M212 215 l10 0 l-4 -5 l0 10 z" transform="translate(768 0)"/>
+  </g>
+
+  <!-- 系统分析师：贯穿全周期 -->
+  <rect x="30" y="290" width="1140" height="56" rx="10" fill="rgba(34,211,238,0.13)" stroke="#22d3ee" stroke-width="2"/>
+  <text x="600" y="316" font-family="sans-serif" font-size="17" font-weight="700" fill="#22d3ee" text-anchor="middle">系统分析师 · 纵贯全周期</text>
+  <text x="600" y="338" font-family="sans-serif" font-size="13" fill="#67e8f9" text-anchor="middle">以业务建模与需求工作流为主轴</text>
+
+  <!-- 架构设计师：聚焦概要设计 -->
+  <rect x="414" y="380" width="180" height="56" rx="10" fill="rgba(168,85,247,0.28)" stroke="#a855f7" stroke-width="2.5"/>
+  <text x="504" y="406" font-family="sans-serif" font-size="16" font-weight="700" fill="#e9d5ff" text-anchor="middle">架构设计师</text>
+  <text x="504" y="426" font-family="sans-serif" font-size="12" fill="#c084fc" text-anchor="middle">架构决策为核心</text>
+
+  <!-- 从架构带向上指向概要设计的虚线 -->
+  <line x1="504" y1="380" x2="504" y2="252" stroke="#a855f7" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.6"/>
+
+  <!-- 底部对比标签 -->
+  <g font-family="sans-serif" font-size="15" font-weight="600" text-anchor="middle">
+    <text x="300" y="500" fill="#67e8f9">▲ 横向贯通 · 追求完整</text>
+    <text x="900" y="500" fill="#c084fc">▲ 纵向深挖 · 追求决策深度</text>
+  </g>
+
+  <!-- 底部说明 -->
+  <text x="600" y="565" font-family="sans-serif" font-size="14" fill="#94a3b8" text-anchor="middle">同一条生命周期主线，两种角色定位：一个看全景，一个钻核心</text>
+</svg>
