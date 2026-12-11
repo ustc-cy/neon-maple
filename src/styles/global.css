@@ -177,7 +177,7 @@ html[data-theme='light'] .prose pre { background: #10162b; }
 .prose { font-size: 1.02rem; }
 .prose h2 { margin-top: 2.4rem; border-bottom: 1px solid var(--border); padding-bottom: 0.5rem; }
 .prose h3 { margin-top: 2rem; }
-.prose img { max-width: 100%; border-radius: var(--radius); border: 1px solid var(--border); cursor: zoom-in; }
+.prose img { max-width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--border); cursor: zoom-in; }
 .prose blockquote {
   margin: 1.5rem 0;
   padding: 0.6rem 1.2rem;
